@@ -4,7 +4,7 @@
 
 LoadPackage( "FinGSetsForCAP", false );
 #! true
-LoadPackage( "Locales", false );
+LoadPackage( "LocalesForCAP", false );
 #! true
 S3 := SymmetricGroup( 3 );; StructureDescription( S3 );; S3;
 #! S3
