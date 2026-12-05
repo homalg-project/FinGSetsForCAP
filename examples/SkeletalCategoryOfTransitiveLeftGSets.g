@@ -22,8 +22,6 @@ Display( TS3 );
 #! * IsFiniteCategory
 #! * IsEquippedWithHomomorphismStructure
 #! * IsCategoryWithCoequalizers
-#! and not yet algorithmically
-#! * IsFinitelyPresentedCategory
 #! and furthermore mathematically
 #! * IsSkeletalCategory
 Omega1 := TS3.1;
