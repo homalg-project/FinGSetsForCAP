@@ -190,7 +190,7 @@
   [4X[32X  Example  [32X[104X
     [4X[25Xgap>[125X [27XLoadPackage( "FinGSetsForCAP", false );[127X[104X
     [4X[28Xtrue[128X[104X
-    [4X[25Xgap>[125X [27XLoadPackage( "Locales", false );[127X[104X
+    [4X[25Xgap>[125X [27XLoadPackage( "LocalesForCAP", false );[127X[104X
     [4X[28Xtrue[128X[104X
     [4X[25Xgap>[125X [27XS3 := SymmetricGroup( 3 );; StructureDescription( S3 );; S3;[127X[104X
     [4X[28XS3[128X[104X
@@ -208,8 +208,6 @@
     [4X[28X* IsFiniteCategory[128X[104X
     [4X[28X* IsEquippedWithHomomorphismStructure[128X[104X
     [4X[28X* IsCategoryWithCoequalizers[128X[104X
-    [4X[28Xand not yet algorithmically[128X[104X
-    [4X[28X* IsFinitelyPresentedCategory[128X[104X
     [4X[28Xand furthermore mathematically[128X[104X
     [4X[28X* IsSkeletalCategory[128X[104X
     [4X[25Xgap>[125X [27XOmega1 := TS3.1;[127X[104X
