@@ -4,7 +4,7 @@
 
 LoadPackage( "FinGSetsForCAP", false );
 #! true
-LoadPackage( "Locales", false );
+LoadPackage( "LocalesForCAP", false );
 #! true
 S3 := SymmetricGroup( 3 );; StructureDescription( S3 );; S3;
 #! S3
@@ -22,8 +22,6 @@ Display( TS3 );
 #! * IsFiniteCategory
 #! * IsEquippedWithHomomorphismStructure
 #! * IsCategoryWithCoequalizers
-#! and not yet algorithmically
-#! * IsFinitelyPresentedCategory
 #! and furthermore mathematically
 #! * IsSkeletalCategory
 Omega1 := TS3.1;
