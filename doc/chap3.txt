@@ -200,7 +200,7 @@
     [4X[28XA CAP category with name SkeletalCategoryOfTransitiveLeftGSets( S3 ) \[128X[104X
     [4X[28Xwith 4 objects:[128X[104X
     [4X[28X[128X[104X
-    [4X[28X25 primitive operations were used to derive 80 operations for this category \[128X[104X
+    [4X[28X25 primitive operations were used to derive 90 operations for this category \[128X[104X
     [4X[28Xwhich algorithmically[128X[104X
     [4X[28X* IsCategoryWithDecidableColifts[128X[104X
     [4X[28X* IsCategoryWithDecidableLifts[128X[104X
