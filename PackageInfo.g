@@ -10,9 +10,9 @@ SetPackageInfo( rec(
 
 PackageName := "FinGSetsForCAP",
 Subtitle := "The (skeletal) elementary topos of finite G-sets",
-Version := "2026.12-02",
+Version := "2026.12-03",
 
-Date := "2026-12-14",
+Date := "2026-12-15",
 License := "GPL-2.0-or-later",
 
 Persons := [
@@ -101,6 +101,7 @@ Dependencies := rec(
                    [ "GAPDoc", ">= 1.5" ],
                    [ "CAP", ">= 2026.12-17" ],
                    [ "GroupsAsCategoriesForCAP", ">= 2026.05-03" ],
+                   [ "ToolsForCategoricalTowers", ">= 2026.12-13" ],
                    [ "FinSetsForCAP", ">= 2022.05-01" ],
                    ],
   ExternalConditions := [ ],
